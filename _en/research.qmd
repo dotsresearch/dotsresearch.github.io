@@ -2,23 +2,36 @@
 title: "Research"
 ---
 
-[TODO: overview paragraph]
+We study dynamics, transport, and cloud processes in the upper troposphere and
+lower stratosphere (UTLS) using satellite observations, reanalysis, and
+trajectory models, and we develop methods for retrieving atmospheric state
+from satellite radiances.
 
 ## Stratosphere–troposphere exchange (STE)
 
-[TODO: description]
+Air exchanged across the tropopause affects the chemical composition and
+radiative effect of the lower stratosphere and the upper troposphere. We quantify
+the mass flux of this exchange and the mechanisms behind it, such as overshooting
+cloud tops and large-scale transport (Rossby wave breaking, tropopause folds).
 
 ## Tropopause folds
 
-[TODO: description]
+Tropopause folds are tongues of stratospheric air drawn down along the tropopause
+by upper-level fronts and jet streaks, and they are the dominant pathway for
+stratosphere-to-troposphere transport in the midlatitudes. We study their
+distribution and the mechanisms that form them, and quantify the associated mass
+exchange.
 
 ## UTLS processes
 
-[TODO: description]
+Our work covers the tropopause region in both the midlatitudes and the tropics —
+for example, gravity waves in the tropical tropopause layer and the cirrus they
+generate, and the monsoon anticyclones found at these altitudes.
 
 ## Microwave satellite retrievals
 
-[TODO: description]
+Machine-learning retrievals of temperature and humidity profiles and
+hydrometeors from ATMS microwave radiances.
 
 <!-- Live-tool card. Put the screenshot in images/tools/ at the repo root and
      uncomment the <a><img> line below. If the URL changes to a real hostname,
@@ -30,11 +43,12 @@ title: "Research"
 ATMS retrievals
 :::
 ::: {.tool-desc}
-[TODO: tool description — retrieved quantities, input data, update cadence]
+Near-real-time retrievals of temperature and humidity profiles, cloud liquid
+water, and ice water path from ATMS microwave radiances, produced on each
+overpass.
 
-Live LightGBM retrievals over East Asia (100–140°E, 10–50°N), compared against MiRS where available.
+Live LightGBM retrievals over East Asia (100–140°E, 10–50°N), compared against
+MiRS where available.
 :::
 [Open the tool](https://140.137.32.73:8050/){.tool-link target="_blank" rel="noopener"}
 :::
-
-[TODO: no screenshot yet — add one to images/tools/]

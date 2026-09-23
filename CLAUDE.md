@@ -125,9 +125,11 @@ Both publication pages use `nocite: '@*'`, which renders every entry in the
 file, so neither `.qmd` needs editing and there is no per-language list to
 keep in sync. Copy one of the existing entries as a template.
 
-Submitted or in-review work goes in as `@unpublished` with
-`note = {Manuscript submitted}`; move it to `@article` once it is accepted.
-The note is printed in place of the journal name.
+Submitted or in-review work goes in as `@unpublished` with a `note` saying
+where it stands (`Manuscript submitted`, or, once a preprint is posted,
+`EGUsphere preprint, in review for Atmos. Chem. Phys.`); move it to
+`@article` once it is accepted. The note is printed in place of the journal
+name.
 
 Two rules for entries, both explained in §9:
 
@@ -153,8 +155,10 @@ The redundancy is deliberate — see §9 for why the style prints `url` rather
 than `doi`. Verify the DOI against Crossref rather than reconstructing it;
 only Copernicus (`10.5194/acp-VOL-PAGE-YEAR`), MDPI
 (`10.3390/<journal><vol><issue><article>`) and AGU (`10.1029/<article id>`)
-are derivable, and AMS and Wiley DOIs are not. `@unpublished` entries have
-neither field.
+are derivable, and AMS and Wiley DOIs are not. An `@unpublished` entry takes
+both fields too **once its preprint is posted** — pointing at the preprint
+DOI (`10.5194/egusphere-YEAR-NNNN` for EGUsphere), so the submitted paper
+still ends in one clickable link. An entry with no preprint has neither.
 
 **A person** — copy a `.person-card` block in `people.qmd` *and*
 `_en/people.qmd`, under the right heading. Only the two staffed headings

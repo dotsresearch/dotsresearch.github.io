@@ -33,22 +33,44 @@ generate, and the monsoon anticyclones found at these altitudes.
 Machine-learning retrievals of temperature and humidity profiles and
 hydrometeors from ATMS microwave radiances.
 
-<!-- Live-tool card. Put the screenshot in images/tools/ at the repo root and
-     uncomment the <a><img> line below. If the URL changes to a real hostname,
-     it is one edit here and one in ../research.qmd. -->
+## Live tools
+
+<!-- Live-tool card: DOTS weather lab. Put the screenshot in images/tools/ at
+     the repo root and uncomment the <a><img> line below. If the URL changes to
+     a real hostname, it is two edits here (the link and the commented image
+     link) and two in ../research.qmd. -->
 ::: {.tool-card}
-<!-- Uncomment once a screenshot exists: <a href="https://140.137.32.73:8050/" target="_blank" rel="noopener"><img src="/images/tools/atms-retrievals.png" class="tool-shot" alt="ATMS retrieval monitor interface"></a> -->
+<!-- Uncomment once a screenshot exists: <a href="https://140.137.32.73:8050/" target="_blank" rel="noopener"><img src="/images/tools/dots-weather-lab.png" class="tool-shot" alt="DOTS weather lab interface"></a> -->
 
 ::: {.tool-name}
-ATMS retrievals
+DOTS weather lab
 :::
 ::: {.tool-desc}
-Near-real-time retrievals of temperature and humidity profiles, cloud liquid
-water, and ice water path from ATMS microwave radiances, produced on each
-overpass.
+A website run by our group on our own server. It shows live satellite and model
+products for East Asia. It is for research and teaching, not for forecasting.
 
-Live LightGBM retrievals over East Asia (100–140°E, 10–50°N), compared against
-MiRS where available.
+**ATMS**: temperature and humidity profiles retrieved from the ATMS microwave
+sounder on NOAA-20, NOAA-21, and Suomi-NPP with our machine-learning (LightGBM)
+model. The site downloads new satellite passes every hour and shows the last
+3 days over 10–50°N, 100–140°E. Users can:
+
+- map temperature, humidity, or total precipitable water at 35 pressure levels,
+  or the raw brightness temperature of all 22 channels
+- click a point to see its vertical profile
+- draw a line to see a vertical cross-section along it
+
+**QG ω**: vertical motion (ω) computed with quasi-geostrophic theory from the
+NOAA GFS model, drawn over Himawari-9 infrared or water-vapor images. It covers
+10–60°N, 85–165°E, every 3 hours over the last 3 days, at 850, 700, 500, and
+300 hPa. Users can:
+
+- compare QG ω with the GFS model's own ω, or show the difference between them
+- add height contours and Q-vectors
+- add tropopause folds found with the Škerlak et al. method
+
+*Note: the ATMS model was trained on summer (June–August 2023) data, and QG ω
+leaves out the heating from clouds and rain. Treat both products as
+illustrations.*
 :::
 [Open the tool](https://140.137.32.73:8050/){.tool-link target="_blank" rel="noopener"}
 :::

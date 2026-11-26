@@ -182,17 +182,21 @@ from the home pages on request. Do not add one back unless asked.
 **Gallery** — there is deliberately no gallery page. It was removed on
 request. Do not add one back unless asked.
 
-**A live tool** — a `.tool-card` in `research.qmd` *and* `_en/research.qmd`:
-a screenshot, `.tool-name`, `.tool-desc`, and a `.tool-link` pill pointing at
-the running app. Screenshots go in `images/tools/`. The card is stacked, not
-two-column, so it degrades to a text-only card while the screenshot is still
-missing — which is why both `<a><img>` lines currently sit commented out.
+**A live tool** — a `.tool-card` in `research.qmd` *and* `_en/research.qmd`,
+under the last section of each page (`## 線上工具（live tools）` /
+`## Live tools`), not under a research theme: a screenshot, `.tool-name`,
+`.tool-desc`, and a `.tool-link` pill pointing at the running app.
+Screenshots go in `images/tools/`. The card is stacked, not two-column, so it
+degrades to a text-only card while the screenshot is still missing — which is
+why both `<a><img>` lines currently sit commented out. `.tool-desc` may hold
+several paragraphs and bullet lists; `styles.scss` keeps the lists compact.
 
-The ATMS card points at a **bare IP with a self-signed certificate**
-(`https://140.137.32.73:8050/`), so visitors get a browser interstitial
-before the app loads. Replacing it with a real hostname is one URL edit per
-language file — four occurrences total, two of them inside the commented-out
-`<img>` links.
+The one card today is **DOTS weather lab**, the group's own site with two
+pages (ATMS retrievals and QG ω over Himawari-9). It points at a **bare IP
+with a self-signed certificate** (`https://140.137.32.73:8050/`), so visitors
+get a browser interstitial before the app loads. Replacing it with a real
+hostname is two URL edits per language file — four occurrences total, two of
+them inside the commented-out `<img>` links.
 
 **A research theme** — add a `##` section to `research.qmd` and
 `_en/research.qmd`, and, if it should be featured, a matching

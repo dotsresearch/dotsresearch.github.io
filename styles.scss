@@ -529,6 +529,7 @@ body:has(.hero) #title-block-header {
   margin-top: 0.4rem;
 }
 .tool-card .tool-desc p:last-child { margin-bottom: 0; }
+.tool-card .tool-desc ul { padding-left: 1.2rem; margin-bottom: 0.75rem; }
 // Pill, not a Bootstrap .btn — so the global `main a` underline rule has to
 // be overridden here, and it is: two classes beat `main a:not(.btn)`.
 .tool-card .tool-link {

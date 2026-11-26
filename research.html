@@ -45,7 +45,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-20b439b49f296047c4314450d68eb808.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0a1fa5ea8d32560cd1cb03f51fac5ee0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -173,16 +173,32 @@ ul.task-list li input[type="checkbox"] {
 <section id="微波衛星反演microwave-satellite-retrievals" class="level2">
 <h2 class="anchored" data-anchor-id="微波衛星反演microwave-satellite-retrievals">微波衛星反演（microwave satellite retrievals）</h2>
 <p>以機器學習從 ATMS 微波輻射量反演溫濕度剖面及水象粒子。</p>
-<!-- 線上工具卡片。擷取畫面請放入 images/tools/，並將下方 <a><img> 那一行
-     取消註解。網址若改為正式網域，這裡與 _en/research.qmd 各改一處即可。 -->
+</section>
+<section id="線上工具live-tools" class="level2">
+<h2 class="anchored" data-anchor-id="線上工具live-tools">線上工具（live tools）</h2>
+<!-- 線上工具卡片：DOTS weather lab。擷取畫面請放入 images/tools/，並將下方
+     <a><img> 那一行取消註解。網址若改為正式網域，這裡與 _en/research.qmd
+     各改兩處（連結與註解中的圖片連結）。 -->
 <div class="tool-card">
-<!-- 擷取畫面就緒後取消註解：<a href="https://140.137.32.73:8050/" target="_blank" rel="noopener"><img src="/images/tools/atms-retrievals.png" class="tool-shot" alt="ATMS 微波反演即時監看介面"></a> -->
+<!-- 擷取畫面就緒後取消註解：<a href="https://140.137.32.73:8050/" target="_blank" rel="noopener"><img src="/images/tools/dots-weather-lab.png" class="tool-shot" alt="DOTS weather lab 網站介面"></a> -->
 <div class="tool-name">
-<p>ATMS 微波反演即時監看</p>
+<p>DOTS weather lab</p>
 </div>
 <div class="tool-desc">
-<p>以 ATMS 微波輻射量，每次衛星過境即時反演溫度與濕度垂直廓線，以及雲液態水與冰水路徑等水成物。</p>
-<p>東亞地區（100–140°E、10–50°N）的 ATMS 反演結果，以 LightGBM 即時運算，並在可取得時與 MiRS 產品比對。</p>
+<p>本實驗室在自己的伺服器上架設的網站，即時提供東亞地區的衛星與模式產品。網站供研究與教學使用，不作為天氣預報。</p>
+<p><strong>ATMS</strong>：以本實驗室的機器學習模式（LightGBM），從 NOAA-20、NOAA-21 與 Suomi-NPP 上的 ATMS 微波探測儀反演溫度與濕度垂直廓線。網站每小時下載新的衛星過境資料，顯示最近 3 天、10–50°N、100–140°E 範圍內的結果。使用者可以：</p>
+<ul>
+<li>繪製 35 個氣壓層的溫度、濕度或總可降水量分布圖，或全部 22 個頻道的原始亮度溫度</li>
+<li>點選任一點，查看該點的垂直廓線</li>
+<li>畫一條線，查看沿線的垂直剖面圖</li>
+</ul>
+<p><strong>QG ω</strong>：以準地轉理論從 NOAA GFS 模式計算垂直運動（ω），疊加在向日葵 9 號（Himawari-9）紅外線或水氣雲圖上。範圍為 10–60°N、85–165°E，涵蓋最近 3 天、每 3 小時一筆，提供 850、700、500 與 300 hPa 四層。使用者可以：</p>
+<ul>
+<li>比較 QG ω 與 GFS 模式本身的 ω，或顯示兩者的差異</li>
+<li>疊加高度場等值線與 Q 向量</li>
+<li>疊加以 Škerlak 等人方法找出的對流層頂摺疊</li>
+</ul>
+<p><em>注意：ATMS 模式以夏季（2023 年 6–8 月）資料訓練，QG ω 則未計入雲與降雨的加熱。兩項產品都請視為示意。</em></p>
 </div>
 <p><a href="https://140.137.32.73:8050/" class="tool-link" target="_blank" rel="noopener">開啟工具</a></p>
 </div>

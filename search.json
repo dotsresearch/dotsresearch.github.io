@@ -32,7 +32,14 @@
     "href": "research.html#微波衛星反演microwave-satellite-retrievals",
     "title": "研究",
     "section": "微波衛星反演（microwave satellite retrievals）",
-    "text": "微波衛星反演（microwave satellite retrievals）\n以機器學習從 ATMS 微波輻射量反演溫濕度剖面及水象粒子。\n\n\n\n\nATMS 微波反演即時監看\n\n\n以 ATMS 微波輻射量，每次衛星過境即時反演溫度與濕度垂直廓線，以及雲液態水與冰水路徑等水成物。\n東亞地區（100–140°E、10–50°N）的 ATMS 反演結果，以 LightGBM 即時運算，並在可取得時與 MiRS 產品比對。\n\n開啟工具"
+    "text": "微波衛星反演（microwave satellite retrievals）\n以機器學習從 ATMS 微波輻射量反演溫濕度剖面及水象粒子。"
+  },
+  {
+    "objectID": "research.html#線上工具live-tools",
+    "href": "research.html#線上工具live-tools",
+    "title": "研究",
+    "section": "線上工具（live tools）",
+    "text": "線上工具（live tools）\n\n\n\n\nDOTS weather lab\n\n\n本實驗室在自己的伺服器上架設的網站，即時提供東亞地區的衛星與模式產品。網站供研究與教學使用，不作為天氣預報。\nATMS：以本實驗室的機器學習模式（LightGBM），從 NOAA-20、NOAA-21 與 Suomi-NPP 上的 ATMS 微波探測儀反演溫度與濕度垂直廓線。網站每小時下載新的衛星過境資料，顯示最近 3 天、10–50°N、100–140°E 範圍內的結果。使用者可以：\n\n繪製 35 個氣壓層的溫度、濕度或總可降水量分布圖，或全部 22 個頻道的原始亮度溫度\n點選任一點，查看該點的垂直廓線\n畫一條線，查看沿線的垂直剖面圖\n\nQG ω：以準地轉理論從 NOAA GFS 模式計算垂直運動（ω），疊加在向日葵 9 號（Himawari-9）紅外線或水氣雲圖上。範圍為 10–60°N、85–165°E，涵蓋最近 3 天、每 3 小時一筆，提供 850、700、500 與 300 hPa 四層。使用者可以：\n\n比較 QG ω 與 GFS 模式本身的 ω，或顯示兩者的差異\n疊加高度場等值線與 Q 向量\n疊加以 Škerlak 等人方法找出的對流層頂摺疊\n\n注意：ATMS 模式以夏季（2023 年 6–8 月）資料訓練，QG ω 則未計入雲與降雨的加熱。兩項產品都請視為示意。\n\n開啟工具"
   },
   {
     "objectID": "people.html",

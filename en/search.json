@@ -32,7 +32,14 @@
     "href": "research.html#microwave-satellite-retrievals",
     "title": "Research",
     "section": "Microwave satellite retrievals",
-    "text": "Microwave satellite retrievals\nMachine-learning retrievals of temperature and humidity profiles and hydrometeors from ATMS microwave radiances.\n\n\n\n\nATMS retrievals\n\n\nNear-real-time retrievals of temperature and humidity profiles, cloud liquid water, and ice water path from ATMS microwave radiances, produced on each overpass.\nLive LightGBM retrievals over East Asia (100–140°E, 10–50°N), compared against MiRS where available.\n\nOpen the tool"
+    "text": "Microwave satellite retrievals\nMachine-learning retrievals of temperature and humidity profiles and hydrometeors from ATMS microwave radiances."
+  },
+  {
+    "objectID": "research.html#live-tools",
+    "href": "research.html#live-tools",
+    "title": "Research",
+    "section": "Live tools",
+    "text": "Live tools\n\n\n\n\nDOTS weather lab\n\n\nA website run by our group on our own server. It shows live satellite and model products for East Asia. It is for research and teaching, not for forecasting.\nATMS: temperature and humidity profiles retrieved from the ATMS microwave sounder on NOAA-20, NOAA-21, and Suomi-NPP with our machine-learning (LightGBM) model. The site downloads new satellite passes every hour and shows the last 3 days over 10–50°N, 100–140°E. Users can:\n\nmap temperature, humidity, or total precipitable water at 35 pressure levels, or the raw brightness temperature of all 22 channels\nclick a point to see its vertical profile\ndraw a line to see a vertical cross-section along it\n\nQG ω: vertical motion (ω) computed with quasi-geostrophic theory from the NOAA GFS model, drawn over Himawari-9 infrared or water-vapor images. It covers 10–60°N, 85–165°E, every 3 hours over the last 3 days, at 850, 700, 500, and 300 hPa. Users can:\n\ncompare QG ω with the GFS model’s own ω, or show the difference between them\nadd height contours and Q-vectors\nadd tropopause folds found with the Škerlak et al. method\n\nNote: the ATMS model was trained on summer (June–August 2023) data, and QG ω leaves out the heating from clouds and rain. Treat both products as illustrations.\n\nOpen the tool"
   },
   {
     "objectID": "people.html",

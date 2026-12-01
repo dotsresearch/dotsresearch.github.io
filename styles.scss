@@ -391,6 +391,37 @@ body:has(.hero) #title-block-header {
   margin-bottom: 0.45rem;
   font-size: 1rem;
 }
+// The title link points at the theme's anchor on research.qmd. Its ::after
+// stretches over the whole card, so the card the hover lift advertises is
+// actually clickable, with one link per card for screen readers.
+// :not(.anchorjs-link) because Quarto's anchor.js injects its own <a> into
+// every heading; stretched, it would sit on top and hijack the click.
+.research-card {
+  position: relative;
+}
+.research-card .anchorjs-link {
+  display: none;
+}
+main .research-card h3 a {
+  color: inherit;
+  border-bottom: none;
+}
+main .research-card h3 a:not(.anchorjs-link)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+main .research-card:hover h3 a {
+  color: $accent-dark;
+}
+main .research-card h3 a:focus-visible {
+  outline: none;
+}
+.research-card:has(h3 a:focus-visible) {
+  outline: 2px solid $accent;
+  outline-offset: 2px;
+}
 .research-card p {
   font-size: 0.9rem;
   color: $ink-muted;
@@ -592,4 +623,18 @@ body:has(.hero) #title-block-header {
 .page-layout-full main.content > p,
 .page-layout-full main.content > section > p {
   max-width: 44rem;
+}
+
+// --- Reduced motion ---------------------------------------------------
+// Keep the hover colour change, drop the lift and the easing.
+@media (prefers-reduced-motion: reduce) {
+  .research-card,
+  .person-card,
+  .tool-card {
+    transition: none;
+  }
+  .research-card:hover,
+  .person-card:hover {
+    transform: none;
+  }
 }

@@ -90,6 +90,20 @@ The toggles are hardcoded navbar links; there is no Quarto i18n feature doing
 this. They are styled in `styles.scss` by an attribute selector on `href`,
 because Quarto navbar items accept no custom CSS class.
 
+A small inline `<script>` in each `_quarto.yml`'s `include-in-header` keeps
+the toggle on the matching page (`/people.html` ↔ `/en/people.html`) by
+rewriting the toggle's href from `location.pathname`. It matches on the same
+rendered hrefs as the CSS (`./en/`, `./../`). This depends on the two trees
+having the same page filenames, which §2 already requires. The two copies of
+the script must stay identical. Without JS the toggle falls back to the other
+language's home page.
+
+The favicon is a `<link rel="icon">` in the same header blocks, not
+`website.favicon`. It follows the logo's path split: `/images/logo.svg` at the
+root, `../images/logo.svg` in `_en/`. Both projects set `open-graph: true`
+with a per-language `description`. There is no `og:image` yet, because link
+previews need a raster image and the logo is SVG.
+
 ## 5. Build, preview, publish
 
 ```bash
@@ -203,6 +217,19 @@ them inside the commented-out `<img>` links.
 `.research-card` on both home pages. The home page can show a subset of
 the research sections; the two home pages must still carry the same cards
 as each other.
+
+Give the section a short explicit anchor, the same in both trees
+(`## 對流層頂摺疊（tropopause folds） {#folds}` / `## Tropopause folds {#folds}`),
+because the auto-generated ids differ between languages. A card is a linked
+title plus one sentence taken from the research text:
+`### [Tropopause folds](research.qmd#folds)`. The link's `::after` stretches
+over the whole card, so the entire card is clickable.
+
+**Contact** — the home pages end with `## 聯絡我們` / `## Contact`: the PI's
+email as a `mailto:` link, plus `[TODO: ...]` markers for the office and a
+note for prospective students. Those markers sit inside HTML comments so
+they stay off the live site; uncomment them in both trees once real details
+are supplied.
 
 ## 7. Placeholder convention
 

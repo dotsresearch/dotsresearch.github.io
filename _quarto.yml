@@ -8,8 +8,12 @@ project:
 
 website:
   title: "DOTS Lab"
+  description: "中國文化大學對流層頂與衛星探測實驗室（DOTS Lab）：研究上對流層與下平流層（UTLS）的動力與傳送過程，並發展衛星觀測分析方法。"
   site-url: "https://dotsresearch.github.io"
   repo-url: "https://github.com/dotsresearch/dotsresearch.github.io"
+  # Link-preview cards (LINE, Facebook, Slack). No og:image yet: previews
+  # need a raster image, and images/logo.svg is SVG. See CLAUDE.md.
+  open-graph: true
   navbar:
     title: "DOTS Lab"
     background: dark
@@ -27,7 +31,7 @@ website:
       - href: /en/
         text: "EN"
   page-footer:
-    left: "© 2026 DOTS Lab · 中國文化大學"
+    left: "© DOTS Lab · 中國文化大學"
     right: "對流層頂與衛星探測實驗室"
 
 lang: zh-Hant
@@ -63,8 +67,14 @@ format:
     # CSS for url() and copies those files from the *current* project, so a
     # url("/images/logo.svg") in the shared theme 404s the English render
     # (it looks under _en/images/).
+    #
+    # The <script> keeps the language toggle on the matching page: the two
+    # trees mirror 1:1, so /people.html <-> /en/people.html. Without JS the
+    # toggle still works, it just lands on the other language's home page.
+    # The same script is in _en/_quarto.yml — keep the two in sync.
     include-in-header:
       - text: |
+          <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
           <style>
             body::before,
             .hero::before,
@@ -72,3 +82,12 @@ format:
               background-image: url("/images/logo.svg");
             }
           </style>
+          <script>
+            document.addEventListener("DOMContentLoaded", function () {
+              var page = location.pathname.split("/").pop();
+              if (!page || /^index(\.html)?$/.test(page)) return;
+              document.querySelectorAll(
+                '.navbar a.nav-link[href$="/en/"], .navbar a.nav-link[href$="/../"]'
+              ).forEach(function (a) { a.href = new URL(page, a.href).href; });
+            });
+          </script>

@@ -7,8 +7,11 @@ project:
 
 website:
   title: "DOTS Lab"
+  description: "DOTS Lab at Chinese Culture University studies dynamics and transport in the upper troposphere and lower stratosphere (UTLS), and develops satellite-based methods for observing them."
   site-url: "https://dotsresearch.github.io/en"
   repo-url: "https://github.com/dotsresearch/dotsresearch.github.io"
+  # See root _quarto.yml: no og:image until a raster logo exists.
+  open-graph: true
   navbar:
     title: "DOTS Lab"
     background: dark
@@ -28,7 +31,7 @@ website:
       - href: ../
         text: "中文"
   page-footer:
-    left: "© 2026 DOTS Lab · Chinese Culture University"
+    left: "© DOTS Lab · Chinese Culture University"
     right: "Dynamics and Observations: Tropopause and Satellites"
 
 lang: en
@@ -40,8 +43,11 @@ format:
     # See root _quarto.yml: logo url must not live in the shared SCSS.
     # Must be ../images, not /images — Quarto rewrites a leading / against
     # THIS project's root (/en/), which would 404 /en/images/logo.svg.
+    # The favicon follows the same rule. The <script> is the same-page language
+    # toggle; keep it identical to the one in the root _quarto.yml.
     include-in-header:
       - text: |
+          <link rel="icon" type="image/svg+xml" href="../images/logo.svg">
           <style>
             body::before,
             .hero::before,
@@ -49,3 +55,12 @@ format:
               background-image: url("../images/logo.svg");
             }
           </style>
+          <script>
+            document.addEventListener("DOMContentLoaded", function () {
+              var page = location.pathname.split("/").pop();
+              if (!page || /^index(\.html)?$/.test(page)) return;
+              document.querySelectorAll(
+                '.navbar a.nav-link[href$="/en/"], .navbar a.nav-link[href$="/../"]'
+              ).forEach(function (a) { a.href = new URL(page, a.href).href; });
+            });
+          </script>

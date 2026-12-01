@@ -3,8 +3,6 @@ _site/
 .quarto/
 _en/.quarto/
 
-# Quarto publish record is intentionally committed (_publish.yml)
-
 .DS_Store
 Thumbs.db
 

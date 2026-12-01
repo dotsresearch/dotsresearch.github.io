@@ -24,22 +24,50 @@ Chinese Culture University · Department of Atmospheric and Geological Sciences 
 We study dynamics and transport in the upper troposphere and lower
 stratosphere (UTLS), and develop satellite-based methods for observing them.
 
+<!-- Each card title links to its section anchor on research.qmd (#ste,
+     #folds, #utls, #retrievals); the whole card is clickable. The one-line
+     descriptions are taken from research.qmd — keep them in step. -->
 ::: {.card-grid}
 ::: {.research-card}
-### Stratosphere–troposphere exchange
+### [Stratosphere–troposphere exchange](research.qmd#ste)
+
+The mass flux of air exchanged across the tropopause, and the mechanisms
+behind it, such as overshooting cloud tops and Rossby wave breaking.
 :::
 
 ::: {.research-card}
-### Tropopause folds
+### [Tropopause folds](research.qmd#folds)
+
+The dominant pathway for stratosphere-to-troposphere transport in the
+midlatitudes. We study their distribution and mechanisms, and quantify the
+associated mass exchange.
 :::
 
 ::: {.research-card}
-### UTLS processes
+### [UTLS processes](research.qmd#utls)
+
+Gravity waves in the tropical tropopause layer and the cirrus they generate,
+and monsoon anticyclones.
 :::
 
 ::: {.research-card}
-### Microwave satellite retrievals
+### [Microwave satellite retrievals](research.qmd#retrievals)
+
+Machine-learning retrievals of temperature and humidity profiles and
+hydrometeors from ATMS microwave radiances.
 :::
 :::
 
 [Read more about our research](research.qmd){.cta-link}
+
+## Contact
+
+Email: [zkw2@ulive.pccu.edu.tw](mailto:zkw2@ulive.pccu.edu.tw)
+
+<!-- [TODO: office location (building and room), and address] -->
+
+<!-- [TODO: note for prospective students — whether the lab is taking MS students and undergraduate project students, and how to get in touch] -->
+
+<!-- The two TODOs above are HTML comments so they stay off the live site;
+     uncomment them once the content exists. -->
+

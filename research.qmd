@@ -4,19 +4,19 @@ title: "研究"
 
 我們以衛星觀測、再分析資料與路徑模式，研究上對流層與下平流層（UTLS）的動力、傳送與雲過程，並發展從衛星輻射量反演大氣狀態的方法。
 
-## 平流層－對流層交換（stratospheric-tropospheric exchange）
+## 平流層－對流層交換（stratospheric-tropospheric exchange） {#ste}
 
 跨越對流層頂的氣體交換，會影響低平流層與上對流層的化學組成與輻射效應。我們量化交換的質量通量及其發生機制，例如過衝雲頂或是大尺度傳輸（例如Rossby wave breaking、對流層頂摺疊）。
 
-## 對流層頂摺疊（tropopause folds）
+## 對流層頂摺疊（tropopause folds） {#folds}
 
 對流層頂摺疊是高層鋒面與噴流在對流層頂處拉伸出的平流層空氣舌狀構造，也是中緯度平流層空氣向下輸送的主要途徑。我們研究摺疊的分布與機制，並量化相關的質量交換。
 
-## UTLS 過程（upper troposphere and lower stratosphere processes）
+## UTLS 過程（upper troposphere and lower stratosphere processes） {#utls}
 
-研究包含中緯度以及熱帶對流層附近的研究，例如熱帶對流層頂層中的重力波及其所生成的卷雲，以及在此高度的季風反氣旋。
+研究範圍涵蓋中緯度與熱帶的對流層頂附近區域，例如熱帶對流層頂層中的重力波及其所生成的卷雲，以及在此高度的季風反氣旋。
 
-## 微波衛星反演（microwave satellite retrievals）
+## 微波衛星反演（microwave satellite retrievals） {#retrievals}
 
 以機器學習從 ATMS 微波輻射量反演溫濕度剖面及水象粒子。
 

@@ -22,9 +22,9 @@ title: "成員"
 - 德州農工大學 大氣科學系&nbsp;博士後研究員
 :::
 ::: {.person-edu}
-- 威斯康辛大學麥迪遜分校 大氣與海洋科學系&nbsp;博士
-- 國立中央大學 遙測科技碩士學位學程&nbsp;碩士
-- 國立中央大學 大氣科學學系太空組&nbsp;學士
+- 2019　威斯康辛大學麥迪遜分校 大氣與海洋科學系&nbsp;博士
+- 2013　國立中央大學 遙測科技碩士學位學程&nbsp;碩士
+- 2011　國立中央大學 大氣科學學系太空組&nbsp;學士
 :::
 ::: {.person-links}
 [Google Scholar](https://scholar.google.com/citations?user=7ZGxKSAAAAAJ&hl=en)

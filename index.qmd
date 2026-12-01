@@ -5,7 +5,7 @@ page-layout: full
 
 ::: {.hero}
 ::: {.hero-eyebrow}
-DOTS Lab 
+DOTS Lab
 :::
 
 # 對流層頂與衛星探測實驗室 {.hero-title}
@@ -15,7 +15,7 @@ DOTS — Dynamics and Observations: Tropopause and Satellites
 :::
 
 ::: {.hero-affil}
-文化大學 · 大氣與地質科學系 · 主持人：張凱威
+中國文化大學 · 大氣與地質科學系 · 主持人：張凱威
 :::
 :::
 
@@ -23,23 +23,43 @@ DOTS — Dynamics and Observations: Tropopause and Satellites
 
 我們研究上對流層與下平流層（UTLS）的動力與傳送過程，也發展衛星觀測分析方法。
 
+<!-- 每張卡片的標題連到 research.qmd 對應段落的錨點（#ste、#folds、#utls、
+     #retrievals），整張卡片都可點選。說明文字取自 research.qmd，兩邊要一致。 -->
 ::: {.card-grid}
 ::: {.research-card}
-### 平流層－對流層交換
+### [平流層－對流層交換](research.qmd#ste)
+
+量化跨越對流層頂的質量通量，以及過衝雲頂、Rossby wave breaking 等交換機制。
 :::
 
 ::: {.research-card}
-### 對流層頂摺疊
+### [對流層頂摺疊](research.qmd#folds)
+
+中緯度平流層空氣向下輸送的主要途徑。我們研究摺疊的分布與機制，並量化相關的質量交換。
 :::
 
 ::: {.research-card}
-### UTLS 過程
+### [UTLS 過程](research.qmd#utls)
+
+熱帶對流層頂層中的重力波及其所生成的卷雲，以及季風反氣旋。
 :::
 
-
 ::: {.research-card}
-### 微波衛星反演
+### [微波衛星反演](research.qmd#retrievals)
+
+以機器學習從 ATMS 微波輻射量反演溫濕度剖面及水象粒子。
 :::
 :::
 
 [閱讀更多研究內容](research.qmd){.cta-link}
+
+## 聯絡我們
+
+電子郵件：[zkw2@ulive.pccu.edu.tw](mailto:zkw2@ulive.pccu.edu.tw)
+
+<!-- [TODO: 研究室位置（大樓與房號）與地址] -->
+
+<!-- [TODO: 招生說明——是否招收碩士班研究生與大學部專題生，以及有興趣的同學該如何聯繫] -->
+
+<!-- 以上兩項 TODO 以 HTML 註解隱藏，避免在公開網站上顯示；補上內容後再取消註解。 -->
+

@@ -7,14 +7,14 @@ lower stratosphere (UTLS) using satellite observations, reanalysis, and
 trajectory models, and we develop methods for retrieving atmospheric state
 from satellite radiances.
 
-## Stratosphere–troposphere exchange (STE)
+## Stratosphere–troposphere exchange (STE) {#ste}
 
 Air exchanged across the tropopause affects the chemical composition and
 radiative effect of the lower stratosphere and the upper troposphere. We quantify
 the mass flux of this exchange and the mechanisms behind it, such as overshooting
 cloud tops and large-scale transport (Rossby wave breaking, tropopause folds).
 
-## Tropopause folds
+## Tropopause folds {#folds}
 
 Tropopause folds are tongues of stratospheric air drawn down along the tropopause
 by upper-level fronts and jet streaks, and they are the dominant pathway for
@@ -22,13 +22,13 @@ stratosphere-to-troposphere transport in the midlatitudes. We study their
 distribution and the mechanisms that form them, and quantify the associated mass
 exchange.
 
-## UTLS processes
+## UTLS processes {#utls}
 
 Our work covers the tropopause region in both the midlatitudes and the tropics —
 for example, gravity waves in the tropical tropopause layer and the cirrus they
 generate, and the monsoon anticyclones found at these altitudes.
 
-## Microwave satellite retrievals
+## Microwave satellite retrievals {#retrievals}
 
 Machine-learning retrievals of temperature and humidity profiles and
 hydrometeors from ATMS microwave radiances.

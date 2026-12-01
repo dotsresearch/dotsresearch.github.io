@@ -7,29 +7,29 @@
     "text": "We study dynamics, transport, and cloud processes in the upper troposphere and lower stratosphere (UTLS) using satellite observations, reanalysis, and trajectory models, and we develop methods for retrieving atmospheric state from satellite radiances."
   },
   {
-    "objectID": "research.html#stratospheretroposphere-exchange-ste",
-    "href": "research.html#stratospheretroposphere-exchange-ste",
+    "objectID": "research.html#ste",
+    "href": "research.html#ste",
     "title": "Research",
     "section": "Stratosphere–troposphere exchange (STE)",
     "text": "Stratosphere–troposphere exchange (STE)\nAir exchanged across the tropopause affects the chemical composition and radiative effect of the lower stratosphere and the upper troposphere. We quantify the mass flux of this exchange and the mechanisms behind it, such as overshooting cloud tops and large-scale transport (Rossby wave breaking, tropopause folds)."
   },
   {
-    "objectID": "research.html#tropopause-folds",
-    "href": "research.html#tropopause-folds",
+    "objectID": "research.html#folds",
+    "href": "research.html#folds",
     "title": "Research",
     "section": "Tropopause folds",
     "text": "Tropopause folds\nTropopause folds are tongues of stratospheric air drawn down along the tropopause by upper-level fronts and jet streaks, and they are the dominant pathway for stratosphere-to-troposphere transport in the midlatitudes. We study their distribution and the mechanisms that form them, and quantify the associated mass exchange."
   },
   {
-    "objectID": "research.html#utls-processes",
-    "href": "research.html#utls-processes",
+    "objectID": "research.html#utls",
+    "href": "research.html#utls",
     "title": "Research",
     "section": "UTLS processes",
     "text": "UTLS processes\nOur work covers the tropopause region in both the midlatitudes and the tropics — for example, gravity waves in the tropical tropopause layer and the cirrus they generate, and the monsoon anticyclones found at these altitudes."
   },
   {
-    "objectID": "research.html#microwave-satellite-retrievals",
-    "href": "research.html#microwave-satellite-retrievals",
+    "objectID": "research.html#retrievals",
+    "href": "research.html#retrievals",
     "title": "Research",
     "section": "Microwave satellite retrievals",
     "text": "Microwave satellite retrievals\nMachine-learning retrievals of temperature and humidity profiles and hydrometeors from ATMS microwave radiances."
@@ -74,7 +74,14 @@
     "href": "index.html#research",
     "title": "Dynamics and Observations: Tropopause and Satellites",
     "section": "Research",
-    "text": "Research\nWe study dynamics and transport in the upper troposphere and lower stratosphere (UTLS), and develop satellite-based methods for observing them.\n\n\nStratosphere–troposphere exchange\n\n\nTropopause folds\n\n\nUTLS processes\n\n\nMicrowave satellite retrievals\n\n\nRead more about our research"
+    "text": "Research\nWe study dynamics and transport in the upper troposphere and lower stratosphere (UTLS), and develop satellite-based methods for observing them.\n\n\n\nStratosphere–troposphere exchange\nThe mass flux of air exchanged across the tropopause, and the mechanisms behind it, such as overshooting cloud tops and Rossby wave breaking.\n\n\nTropopause folds\nThe dominant pathway for stratosphere-to-troposphere transport in the midlatitudes. We study their distribution and mechanisms, and quantify the associated mass exchange.\n\n\nUTLS processes\nGravity waves in the tropical tropopause layer and the cirrus they generate, and monsoon anticyclones.\n\n\nMicrowave satellite retrievals\nMachine-learning retrievals of temperature and humidity profiles and hydrometeors from ATMS microwave radiances.\n\n\nRead more about our research"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Dynamics and Observations: Tropopause and Satellites",
+    "section": "Contact",
+    "text": "Contact\nEmail: zkw2@ulive.pccu.edu.tw"
   },
   {
     "objectID": "publications.html",

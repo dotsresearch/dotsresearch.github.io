@@ -45,7 +45,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-0a1fa5ea8d32560cd1cb03f51fac5ee0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-00376e359509c26bae3534c5908750e3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,6 +73,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<link rel="icon" type="image/svg+xml" href="../images/logo.svg">
 <style>
   body::before,
   .hero::before,
@@ -80,8 +81,20 @@ ul.task-list li input[type="checkbox"] {
     background-image: url("../images/logo.svg");
   }
 </style>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var page = location.pathname.split("/").pop();
+    if (!page || /^index(\.html)?$/.test(page)) return;
+    document.querySelectorAll(
+      '.navbar a.nav-link[href$="/en/"], .navbar a.nav-link[href$="/../"]'
+    ).forEach(function (a) { a.href = new URL(page, a.href).href; });
+  });
+</script>
 
 
+<meta property="og:title" content="Dynamics and Observations: Tropopause and Satellites">
+<meta property="og:description" content="DOTS Lab at Chinese Culture University studies dynamics and transport in the upper troposphere and lower stratosphere (UTLS), and develops satellite-based methods for observing them.">
+<meta property="og:site_name" content="DOTS Lab">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -158,21 +171,36 @@ ul.task-list li input[type="checkbox"] {
 <section id="research" class="level2">
 <h2 class="anchored" data-anchor-id="research">Research</h2>
 <p>We study dynamics and transport in the upper troposphere and lower stratosphere (UTLS), and develop satellite-based methods for observing them.</p>
+<!-- Each card title links to its section anchor on research.qmd (#ste,
+     #folds, #utls, #retrievals); the whole card is clickable. The one-line
+     descriptions are taken from research.qmd — keep them in step. -->
 <div class="card-grid">
 <section id="stratospheretroposphere-exchange" class="level3 research-card">
-<h3 class="anchored" data-anchor-id="stratospheretroposphere-exchange">Stratosphere–troposphere exchange</h3>
+<h3 class="anchored" data-anchor-id="stratospheretroposphere-exchange"><a href="./research.html#ste">Stratosphere–troposphere exchange</a></h3>
+<p>The mass flux of air exchanged across the tropopause, and the mechanisms behind it, such as overshooting cloud tops and Rossby wave breaking.</p>
 </section>
 <section id="tropopause-folds" class="level3 research-card">
-<h3 class="anchored" data-anchor-id="tropopause-folds">Tropopause folds</h3>
+<h3 class="anchored" data-anchor-id="tropopause-folds"><a href="./research.html#folds">Tropopause folds</a></h3>
+<p>The dominant pathway for stratosphere-to-troposphere transport in the midlatitudes. We study their distribution and mechanisms, and quantify the associated mass exchange.</p>
 </section>
 <section id="utls-processes" class="level3 research-card">
-<h3 class="anchored" data-anchor-id="utls-processes">UTLS processes</h3>
+<h3 class="anchored" data-anchor-id="utls-processes"><a href="./research.html#utls">UTLS processes</a></h3>
+<p>Gravity waves in the tropical tropopause layer and the cirrus they generate, and monsoon anticyclones.</p>
 </section>
 <section id="microwave-satellite-retrievals" class="level3 research-card">
-<h3 class="anchored" data-anchor-id="microwave-satellite-retrievals">Microwave satellite retrievals</h3>
+<h3 class="anchored" data-anchor-id="microwave-satellite-retrievals"><a href="./research.html#retrievals">Microwave satellite retrievals</a></h3>
+<p>Machine-learning retrievals of temperature and humidity profiles and hydrometeors from ATMS microwave radiances.</p>
 </section>
 </div>
 <p><a href="./research.html" class="cta-link">Read more about our research</a></p>
+</section>
+<section id="contact" class="level2">
+<h2 class="anchored" data-anchor-id="contact">Contact</h2>
+<p>Email: <a href="mailto:zkw2@ulive.pccu.edu.tw">zkw2@ulive.pccu.edu.tw</a></p>
+<!-- [TODO: office location (building and room), and address] -->
+<!-- [TODO: note for prospective students — whether the lab is taking MS students and undergraduate project students, and how to get in touch] -->
+<!-- The two TODOs above are HTML comments so they stay off the live site;
+     uncomment them once the content exists. -->
 
 
 </section>
@@ -582,7 +610,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 DOTS Lab · Chinese Culture University</p>
+<p>© DOTS Lab · Chinese Culture University</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

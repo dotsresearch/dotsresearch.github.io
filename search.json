@@ -7,29 +7,29 @@
     "text": "我們以衛星觀測、再分析資料與路徑模式，研究上對流層與下平流層（UTLS）的動力、傳送與雲過程，並發展從衛星輻射量反演大氣狀態的方法。"
   },
   {
-    "objectID": "research.html#平流層對流層交換stratospheric-tropospheric-exchange",
-    "href": "research.html#平流層對流層交換stratospheric-tropospheric-exchange",
+    "objectID": "research.html#ste",
+    "href": "research.html#ste",
     "title": "研究",
     "section": "平流層－對流層交換（stratospheric-tropospheric exchange）",
     "text": "平流層－對流層交換（stratospheric-tropospheric exchange）\n跨越對流層頂的氣體交換，會影響低平流層與上對流層的化學組成與輻射效應。我們量化交換的質量通量及其發生機制，例如過衝雲頂或是大尺度傳輸（例如Rossby wave breaking、對流層頂摺疊）。"
   },
   {
-    "objectID": "research.html#對流層頂摺疊tropopause-folds",
-    "href": "research.html#對流層頂摺疊tropopause-folds",
+    "objectID": "research.html#folds",
+    "href": "research.html#folds",
     "title": "研究",
     "section": "對流層頂摺疊（tropopause folds）",
     "text": "對流層頂摺疊（tropopause folds）\n對流層頂摺疊是高層鋒面與噴流在對流層頂處拉伸出的平流層空氣舌狀構造，也是中緯度平流層空氣向下輸送的主要途徑。我們研究摺疊的分布與機制，並量化相關的質量交換。"
   },
   {
-    "objectID": "research.html#utls-過程upper-troposphere-and-lower-stratosphere-processes",
-    "href": "research.html#utls-過程upper-troposphere-and-lower-stratosphere-processes",
+    "objectID": "research.html#utls",
+    "href": "research.html#utls",
     "title": "研究",
     "section": "UTLS 過程（upper troposphere and lower stratosphere processes）",
-    "text": "UTLS 過程（upper troposphere and lower stratosphere processes）\n研究包含中緯度以及熱帶對流層附近的研究，例如熱帶對流層頂層中的重力波及其所生成的卷雲，以及在此高度的季風反氣旋。"
+    "text": "UTLS 過程（upper troposphere and lower stratosphere processes）\n研究範圍涵蓋中緯度與熱帶的對流層頂附近區域，例如熱帶對流層頂層中的重力波及其所生成的卷雲，以及在此高度的季風反氣旋。"
   },
   {
-    "objectID": "research.html#微波衛星反演microwave-satellite-retrievals",
-    "href": "research.html#微波衛星反演microwave-satellite-retrievals",
+    "objectID": "research.html#retrievals",
+    "href": "research.html#retrievals",
     "title": "研究",
     "section": "微波衛星反演（microwave satellite retrievals）",
     "text": "微波衛星反演（microwave satellite retrievals）\n以機器學習從 ATMS 微波輻射量反演溫濕度剖面及水象粒子。"
@@ -46,14 +46,14 @@
     "href": "people.html",
     "title": "成員",
     "section": "",
-    "text": "張凱威 Kai-Wei Chang\n\n\n專任助理教授\n\n\n\n德州農工大學 大氣科學系 博士後研究員\n\n\n\n\n威斯康辛大學麥迪遜分校 大氣與海洋科學系 博士\n國立中央大學 遙測科技碩士學位學程 碩士\n國立中央大學 大氣科學學系太空組 學士\n\n\n\nGoogle Scholar"
+    "text": "張凱威 Kai-Wei Chang\n\n\n專任助理教授\n\n\n\n德州農工大學 大氣科學系 博士後研究員\n\n\n\n\n2019　威斯康辛大學麥迪遜分校 大氣與海洋科學系 博士\n2013　國立中央大學 遙測科技碩士學位學程 碩士\n2011　國立中央大學 大氣科學學系太空組 學士\n\n\n\nGoogle Scholar"
   },
   {
     "objectID": "people.html#主持人",
     "href": "people.html#主持人",
     "title": "成員",
     "section": "",
-    "text": "張凱威 Kai-Wei Chang\n\n\n專任助理教授\n\n\n\n德州農工大學 大氣科學系 博士後研究員\n\n\n\n\n威斯康辛大學麥迪遜分校 大氣與海洋科學系 博士\n國立中央大學 遙測科技碩士學位學程 碩士\n國立中央大學 大氣科學學系太空組 學士\n\n\n\nGoogle Scholar"
+    "text": "張凱威 Kai-Wei Chang\n\n\n專任助理教授\n\n\n\n德州農工大學 大氣科學系 博士後研究員\n\n\n\n\n2019　威斯康辛大學麥迪遜分校 大氣與海洋科學系 博士\n2013　國立中央大學 遙測科技碩士學位學程 碩士\n2011　國立中央大學 大氣科學學系太空組 學士\n\n\n\nGoogle Scholar"
   },
   {
     "objectID": "people.html#研究助理",
@@ -67,14 +67,21 @@
     "href": "index.html",
     "title": "對流層頂與衛星探測實驗室",
     "section": "",
-    "text": "DOTS Lab\n\n\n\n\nDOTS — Dynamics and Observations: Tropopause and Satellites\n\n\n文化大學 · 大氣與地質科學系 · 主持人：張凱威"
+    "text": "DOTS Lab\n\n\n\n\nDOTS — Dynamics and Observations: Tropopause and Satellites\n\n\n中國文化大學 · 大氣與地質科學系 · 主持人：張凱威"
   },
   {
     "objectID": "index.html#研究方向",
     "href": "index.html#研究方向",
     "title": "對流層頂與衛星探測實驗室",
     "section": "研究方向",
-    "text": "研究方向\n我們研究上對流層與下平流層（UTLS）的動力與傳送過程，也發展衛星觀測分析方法。\n\n\n平流層－對流層交換\n\n\n對流層頂摺疊\n\n\nUTLS 過程\n\n\n微波衛星反演\n\n\n閱讀更多研究內容"
+    "text": "研究方向\n我們研究上對流層與下平流層（UTLS）的動力與傳送過程，也發展衛星觀測分析方法。\n\n\n\n平流層－對流層交換\n量化跨越對流層頂的質量通量，以及過衝雲頂、Rossby wave breaking 等交換機制。\n\n\n對流層頂摺疊\n中緯度平流層空氣向下輸送的主要途徑。我們研究摺疊的分布與機制，並量化相關的質量交換。\n\n\nUTLS 過程\n熱帶對流層頂層中的重力波及其所生成的卷雲，以及季風反氣旋。\n\n\n微波衛星反演\n以機器學習從 ATMS 微波輻射量反演溫濕度剖面及水象粒子。\n\n\n閱讀更多研究內容"
+  },
+  {
+    "objectID": "index.html#聯絡我們",
+    "href": "index.html#聯絡我們",
+    "title": "對流層頂與衛星探測實驗室",
+    "section": "聯絡我們",
+    "text": "聯絡我們\n電子郵件：zkw2@ulive.pccu.edu.tw"
   },
   {
     "objectID": "publications.html",

@@ -45,7 +45,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-0a1fa5ea8d32560cd1cb03f51fac5ee0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-00376e359509c26bae3534c5908750e3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,6 +73,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "搜尋"
   }
 }</script>
+<link rel="icon" type="image/svg+xml" href="./images/logo.svg">
 <style>
   body::before,
   .hero::before,
@@ -80,8 +81,19 @@ ul.task-list li input[type="checkbox"] {
     background-image: url("./images/logo.svg");
   }
 </style>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var page = location.pathname.split("/").pop();
+    if (!page || /^index(\.html)?$/.test(page)) return;
+    document.querySelectorAll(
+      '.navbar a.nav-link[href$="/en/"], .navbar a.nav-link[href$="/../"]'
+    ).forEach(function (a) { a.href = new URL(page, a.href).href; });
+  });
+</script>
 
 
+<meta property="og:title" content="成員 – DOTS Lab">
+<meta property="og:site_name" content="DOTS Lab">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -178,9 +190,9 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="person-edu">
 <ul>
-<li>威斯康辛大學麥迪遜分校 大氣與海洋科學系&nbsp;博士</li>
-<li>國立中央大學 遙測科技碩士學位學程&nbsp;碩士</li>
-<li>國立中央大學 大氣科學學系太空組&nbsp;學士</li>
+<li>2019　威斯康辛大學麥迪遜分校 大氣與海洋科學系&nbsp;博士</li>
+<li>2013　國立中央大學 遙測科技碩士學位學程&nbsp;碩士</li>
+<li>2011　國立中央大學 大氣科學學系太空組&nbsp;學士</li>
 </ul>
 </div>
 <div class="person-links">
@@ -617,7 +629,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 DOTS Lab · 中國文化大學</p>
+<p>© DOTS Lab · 中國文化大學</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

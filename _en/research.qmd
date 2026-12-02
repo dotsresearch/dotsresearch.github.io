@@ -30,11 +30,11 @@ generate, and the monsoon anticyclones found at these altitudes.
 
 ## Jet stream waviness {#jets}
 
-The jet streams high in the atmosphere do not circle the globe in straight
-lines; they meander like rivers, and how strongly they meander affects how
-weather systems move and how long they persist. We study how wavy the jets
-are, what makes them wavy, and how that may change as the climate changes,
-using observations, climate models, and simplified idealized models.
+Jet stream waviness — the meridional meandering of the upper-tropospheric
+jets — reflects Rossby wave activity and is linked to the persistence of
+midlatitude weather regimes. We study the dynamical controls on jet waviness
+and its response to climate change, combining observations, climate models,
+and idealized models.
 
 ## Microwave satellite retrievals {#retrievals}
 

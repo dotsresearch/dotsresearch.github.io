@@ -53,8 +53,8 @@ and monsoon anticyclones.
 ::: {.research-card}
 ### [Jet stream waviness](research.qmd#jets)
 
-The jet streams meander like rivers. We study how wavy they are, why, and
-how that may change with the climate.
+The meridional meandering of the upper-tropospheric jets: its dynamical
+controls and its response to climate change.
 :::
 
 ::: {.research-card}

@@ -47,7 +47,7 @@ DOTS — Dynamics and Observations: Tropopause and Satellites
 ::: {.research-card}
 ### [噴流彎曲度](research.qmd#jets)
 
-高空噴流像河流般蜿蜒。我們研究它有多彎曲、為何彎曲，以及在氣候變遷下如何改變。
+上對流層噴流的經向擺動程度：其動力機制，以及對氣候變遷的響應。
 :::
 
 ::: {.research-card}

@@ -4,7 +4,7 @@
     "href": "research.html",
     "title": "研究",
     "section": "",
-    "text": "我們以衛星觀測、再分析資料與路徑模式，研究上對流層與下平流層（UTLS）的動力、傳送與雲過程，並發展從衛星輻射量反演大氣狀態的方法。"
+    "text": "我們以衛星觀測、再分析資料、路徑模式，以及氣候與理想化模式，研究上對流層與下平流層（UTLS）的動力、傳送與雲過程，並發展從衛星輻射量反演大氣狀態的方法。"
   },
   {
     "objectID": "research.html#ste",
@@ -26,6 +26,13 @@
     "title": "研究",
     "section": "UTLS 過程（upper troposphere and lower stratosphere processes）",
     "text": "UTLS 過程（upper troposphere and lower stratosphere processes）\n研究範圍涵蓋中緯度與熱帶的對流層頂附近區域，例如熱帶對流層頂層中的重力波及其所生成的卷雲，以及在此高度的季風反氣旋。"
+  },
+  {
+    "objectID": "research.html#jets",
+    "href": "research.html#jets",
+    "title": "研究",
+    "section": "噴流彎曲度（jet stream waviness）",
+    "text": "噴流彎曲度（jet stream waviness）\n噴流彎曲度指上對流層噴流在經向上的擺動程度，反映 Rossby 波活動的強弱，並與中緯度天氣型態的持續性有關。我們研究控制噴流彎曲度的動力機制，以及其對氣候變遷的響應，結合觀測資料、氣候模式與理想化模式進行分析。"
   },
   {
     "objectID": "research.html#retrievals",
@@ -74,7 +81,7 @@
     "href": "index.html#研究方向",
     "title": "對流層頂與衛星探測實驗室",
     "section": "研究方向",
-    "text": "研究方向\n我們研究上對流層與下平流層（UTLS）的動力與傳送過程，也發展衛星觀測分析方法。\n\n\n\n平流層－對流層交換\n量化跨越對流層頂的質量通量，以及過衝雲頂、Rossby wave breaking 等交換機制。\n\n\n對流層頂摺疊\n中緯度平流層空氣向下輸送的主要途徑。我們研究摺疊的分布與機制，並量化相關的質量交換。\n\n\nUTLS 過程\n熱帶對流層頂層中的重力波及其所生成的卷雲，以及季風反氣旋。\n\n\n微波衛星反演\n以機器學習從 ATMS 微波輻射量反演溫濕度剖面及水象粒子。\n\n\n閱讀更多研究內容"
+    "text": "研究方向\n我們研究上對流層與下平流層（UTLS）的動力與傳送過程，也發展衛星觀測分析方法。\n\n\n\n平流層－對流層交換\n量化跨越對流層頂的質量通量，以及過衝雲頂、Rossby wave breaking 等交換機制。\n\n\n對流層頂摺疊\n中緯度平流層空氣向下輸送的主要途徑。我們研究摺疊的分布與機制，並量化相關的質量交換。\n\n\nUTLS 過程\n熱帶對流層頂層中的重力波及其所生成的卷雲，以及季風反氣旋。\n\n\n噴流彎曲度\n上對流層噴流的經向擺動程度：其動力機制，以及對氣候變遷的響應。\n\n\n微波衛星反演\n以機器學習從 ATMS 微波輻射量反演溫濕度剖面及水象粒子。\n\n\n閱讀更多研究內容"
   },
   {
     "objectID": "index.html#聯絡我們",

@@ -4,7 +4,7 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "We study dynamics, transport, and cloud processes in the upper troposphere and lower stratosphere (UTLS) using satellite observations, reanalysis, and trajectory models, and we develop methods for retrieving atmospheric state from satellite radiances."
+    "text": "We study dynamics, transport, and cloud processes in the upper troposphere and lower stratosphere (UTLS) using satellite observations, reanalysis, trajectory models, and climate and idealized models, and we develop methods for retrieving atmospheric state from satellite radiances."
   },
   {
     "objectID": "research.html#ste",
@@ -26,6 +26,13 @@
     "title": "Research",
     "section": "UTLS processes",
     "text": "UTLS processes\nOur work covers the tropopause region in both the midlatitudes and the tropics — for example, gravity waves in the tropical tropopause layer and the cirrus they generate, and the monsoon anticyclones found at these altitudes."
+  },
+  {
+    "objectID": "research.html#jets",
+    "href": "research.html#jets",
+    "title": "Research",
+    "section": "Jet stream waviness",
+    "text": "Jet stream waviness\nJet stream waviness — the meridional meandering of the upper-tropospheric jets — reflects Rossby wave activity and is linked to the persistence of midlatitude weather regimes. We study the dynamical controls on jet waviness and its response to climate change, combining observations, climate models, and idealized models."
   },
   {
     "objectID": "research.html#retrievals",
@@ -74,7 +81,7 @@
     "href": "index.html#research",
     "title": "Dynamics and Observations: Tropopause and Satellites",
     "section": "Research",
-    "text": "Research\nWe study dynamics and transport in the upper troposphere and lower stratosphere (UTLS), and develop satellite-based methods for observing them.\n\n\n\nStratosphere–troposphere exchange\nThe mass flux of air exchanged across the tropopause, and the mechanisms behind it, such as overshooting cloud tops and Rossby wave breaking.\n\n\nTropopause folds\nThe dominant pathway for stratosphere-to-troposphere transport in the midlatitudes. We study their distribution and mechanisms, and quantify the associated mass exchange.\n\n\nUTLS processes\nGravity waves in the tropical tropopause layer and the cirrus they generate, and monsoon anticyclones.\n\n\nMicrowave satellite retrievals\nMachine-learning retrievals of temperature and humidity profiles and hydrometeors from ATMS microwave radiances.\n\n\nRead more about our research"
+    "text": "Research\nWe study dynamics and transport in the upper troposphere and lower stratosphere (UTLS), and develop satellite-based methods for observing them.\n\n\n\nStratosphere–troposphere exchange\nThe mass flux of air exchanged across the tropopause, and the mechanisms behind it, such as overshooting cloud tops and Rossby wave breaking.\n\n\nTropopause folds\nThe dominant pathway for stratosphere-to-troposphere transport in the midlatitudes. We study their distribution and mechanisms, and quantify the associated mass exchange.\n\n\nUTLS processes\nGravity waves in the tropical tropopause layer and the cirrus they generate, and monsoon anticyclones.\n\n\nJet stream waviness\nThe meridional meandering of the upper-tropospheric jets: its dynamical controls and its response to climate change.\n\n\nMicrowave satellite retrievals\nMachine-learning retrievals of temperature and humidity profiles and hydrometeors from ATMS microwave radiances.\n\n\nRead more about our research"
   },
   {
     "objectID": "index.html#contact",

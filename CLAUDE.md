@@ -265,19 +265,28 @@ only the initials `C.-H.` are confirmed, from the manuscript author list.
 
 `styles.scss` is a Bootstrap `cosmo` override with a `scss:defaults` block
 (palette, type scale, navbar variables) and a `scss:rules` block (component
-styles). Palette: dusk `#0d1b2e` (navbar, footer, top of the home hero),
-slate ink `#1b2a3a`, muted `#5f7183`, tropopause teal `#2b8aa8`, spare
-sunrise gold `#d4a054` (hero eyebrow, 3px horizon, language-toggle hover —
-never body-link colour), cool paper `#f3f7fa` with white cards. Type:
-Inter + Noto Sans TC from Google Fonts, imported at the top of
+styles). The site is **black and white on purpose** — the colours mean
+something to the PI. Palette: black `#111111` (navbar, footer, home hero,
+which fades to charcoal `#262626`), ink `#1a1a1a`, muted `#5f5f5f`, paper
+`#fafafa` with white cards, grey rules `#dcdcdc`. Links, pills, card edges
+and focus rings are ink, not a colour; a link is marked by its underline.
+Type: Inter + Noto Sans TC from Google Fonts, imported at the top of
 `scss:defaults` — Noto Sans TC is what makes the Chinese pages render
 properly, so keep it in the stack.
 
-Atmospheric rather than flat: the home hero is a dusk-to-teal CSS gradient
-(no image), navbar and footer are dusk bookends, and cards may use a soft
-hover lift. No heavy drop shadows. Gold is decoration only. Both
-`_quarto.yml` files set `navbar.background: dark` so search and the
-hamburger stay light on dusk. Component classes: `.hero`, `.card-grid` +
+The only colour is the otter logo's swirl: turquoise `#10b3ac` and red
+`#da3438` (`$swirl-turquoise`, `$swirl-red`). Outside the logo it appears
+in exactly one place, the 3px turquoise→red horizon line (`$swirl-line`)
+under the navbar, the home hero and above the footer. Never use it for
+links, text or fills. The logo was recoloured from an earlier blue-and-orange
+version by exact fill/stroke substitution (blue → turquoise, orange → red,
+warm greys and cream → neutral greys and white); the original is in git
+history. If the logo changes, update the two `$swirl-*` values to match.
+
+Navbar and footer are black bookends, and cards may use a soft hover lift.
+No heavy drop shadows. Both `_quarto.yml` files set
+`navbar.background: dark` so search and the hamburger stay light on black.
+Component classes: `.hero`, `.card-grid` +
 `.research-card`, `.people-grid` + `.person-card` (with `.person-photo`,
 `.person-name`, `.person-role`, `.person-exp`, `.person-edu`,
 `.person-links`, `.person-bio`), `.tool-card` (with

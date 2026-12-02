@@ -13,6 +13,7 @@ Published at <https://dotsresearch.github.io> from the `gh-pages` branch.
 ```
 .                     Chinese project  (_quarto.yml,     lang: zh-Hant) -> _site/
 ├── _en/              English project  (_en/_quarto.yml, lang: en)      -> _site/en/
+├── files/            shared downloads, e.g. the PI's CV PDF (root only)
 ├── images/           shared images    (root only — never duplicated into _en/)
 │   ├── tools/        screenshots of live tools
 │   └── people/       member photos
@@ -189,6 +190,16 @@ Put the photo in `images/people/` and reference it as
 `/images/people/name.jpg`. Nobody has a photo yet, so both existing cards
 carry their `<img>` line commented out — uncomment it once the file exists,
 rather than leaving the page pointing at a missing image.
+
+**The PI's CV** — a PDF at `files/cv-kai-wei-chang.pdf`, linked from the
+PI card's `.person-links` on both people pages. To update it, copy the new
+PDF over that file, keeping the filename so the link never changes, then
+build and publish. The source is the Word file in `~/Dropbox/CV/`
+(`cv_YYYYMMDD.docx`, exported to PDF from Word). `files/` is a root-only shared
+asset like `images/`, copied into `_site/` by `resources:` in the root
+`_quarto.yml`. The link paths differ on purpose: `/files/...` in
+`people.qmd`, but `../files/...` in `_en/people.qmd`. Quarto rewrites a
+leading `/` against the English project's root, which would give `/en/files/`.
 
 **News** — there is deliberately no news section or news page. It was removed
 from the home pages on request. Do not add one back unless asked.

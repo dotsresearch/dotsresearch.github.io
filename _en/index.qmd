@@ -53,8 +53,8 @@ and monsoon anticyclones.
 ::: {.research-card}
 ### [Jet stream waviness](research.qmd#jets)
 
-How wavy the upper-tropospheric jets are, and how that changes with the
-climate. We combine reanalyses, climate models, and idealized experiments.
+The jet streams meander like rivers. We study how wavy they are, why, and
+how that may change with the climate.
 :::
 
 ::: {.research-card}

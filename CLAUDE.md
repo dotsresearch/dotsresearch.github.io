@@ -265,23 +265,40 @@ only the initials `C.-H.` are confirmed, from the manuscript author list.
 
 `styles.scss` is a Bootstrap `cosmo` override with a `scss:defaults` block
 (palette, type scale, navbar variables) and a `scss:rules` block (component
-styles). The site is **black and white on purpose** — the colours mean
-something to the PI. Palette: black `#111111` (navbar, footer, home hero,
-which fades to charcoal `#262626`), ink `#1a1a1a`, muted `#5f5f5f`, paper
-`#fafafa` with white cards, grey rules `#dcdcdc`. Links, pills, card edges
-and focus rings are ink, not a colour; a link is marked by its underline.
-Type: Inter + Noto Sans TC from Google Fonts, imported at the top of
+styles). The site is **black and white on purpose**, and its few colours
+are drawn from a character who matters to the PI: a white jacket over a
+black shirt, a slate-grey satin cravat, silver filigree, turquoise hair
+fading to periwinkle at the tips, and crimson eyes. Keep that lineage in
+mind before "tidying" any of these values.
+
+Palette: black `#111111` (navbar, footer, home hero, which fades to
+charcoal `#262626`), ink `#1a1a1a`, cravat-slate muted text `#5a636e`
+(5.8:1 on paper — keep it ≥ 4.5:1), paper `#fafafa` with white cards,
+cool rules `#d6dbe1`, silver `#c4cad1`. Links, pills, card edges and focus
+rings are ink, not a colour; a link is marked by its underline. Type:
+Inter + Noto Sans TC from Google Fonts, imported at the top of
 `scss:defaults` — Noto Sans TC is what makes the Chinese pages render
 properly, so keep it in the stack.
 
-The only colour is the otter logo's swirl: turquoise `#10b3ac` and red
-`#da3438` (`$swirl-turquoise`, `$swirl-red`). Outside the logo it appears
-in exactly one place, the 3px turquoise→red horizon line (`$swirl-line`)
-under the navbar, the home hero and above the footer. Never use it for
-links, text or fills. The logo was recoloured from an earlier blue-and-orange
-version by exact fill/stroke substitution (blue → turquoise, orange → red,
-warm greys and cream → neutral greys and white); the original is in git
-history. If the logo changes, update the two `$swirl-*` values to match.
+Colour appears in exactly these places, and nowhere else — never for
+links, body text or fills:
+
+- **The otter logo's swirl** — hair turquoise fading top-to-bottom into
+  periwinkle, with an eye-crimson core.
+- **The horizon line** (`$horizon`) under the navbar, under the home hero
+  and on top of the footer: a 3px turquoise→periwinkle hair gradient
+  (`$hair-line`) with a 1px silver hairline on its black side.
+- **The crimson "eye" marks** (`@mixin eye-mark`): a slit-pupil lozenge
+  before every `main h2` and before the hero eyebrow. Red stays rare; do
+  not add more.
+- **Silver** also underlines `main h2` and outlines the language toggle.
+
+The logo was recoloured from the original blue-and-orange version (in git
+history, before `3fc124f`) by a script that edits each path's fill: warm
+greys and cream → neutral; orange → crimson; each blue path → a hue blended
+from turquoise to periwinkle by the y of its starting point, keeping its
+lightness. If the logo changes, update `$hair-turquoise`,
+`$hair-periwinkle` and `$eye-crimson` to match.
 
 Navbar and footer are black bookends, and cards may use a soft hover lift.
 No heavy drop shadows. Both `_quarto.yml` files set

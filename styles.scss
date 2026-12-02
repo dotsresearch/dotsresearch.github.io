@@ -3,24 +3,31 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap');
 
 // ---------------------------------------------------------------------
-// DOTS Lab palette — black and white. Black chrome (navbar, home hero,
-// footer) on a white page with grey ink. The only colour on the site is
-// the otter logo's turquoise-and-red swirl, echoed once in the thin
-// horizon lines. Never use the swirl colours for links or text.
+// DOTS Lab palette — black and white, drawn from a character who matters
+// to the PI: a white jacket over black, a slate-grey cravat, silver
+// filigree, turquoise hair fading to periwinkle, crimson eyes. Black chrome
+// (navbar, home hero, footer) on a white page with slate ink. Colour is
+// confined to the otter logo, the thin horizon lines, and the small
+// crimson "eye" marks. Never use the colours for links, text or fills.
 // ---------------------------------------------------------------------
 $black:       #111111;
 $charcoal:    #262626;
 $ink:         #1a1a1a;
-$ink-muted:   #5f5f5f;
+$ink-muted:   #5a636e;   // cravat slate
 $paper:       #fafafa;
 $paper-card:  #ffffff;
-$wash:        #f2f2f2;
-$rule:        #dcdcdc;
+$wash:        #f1f3f5;
+$rule:        #d6dbe1;
+$silver:      #c4cad1;   // filigree
 $hero-fg:     #f5f5f5;
 // Taken from images/logo.svg — keep in step if the logo changes.
-$swirl-turquoise: #10b3ac;
-$swirl-red:       #da3438;
-$swirl-line: linear-gradient(90deg, $swirl-turquoise 0%, $swirl-red 100%);
+$hair-turquoise:  #5dbeb0;
+$hair-periwinkle: #7a86da;
+$eye-crimson:     #d11f3c;
+$hair-line: linear-gradient(90deg, $hair-turquoise 0%, $hair-periwinkle 100%);
+// Horizon: a 1px silver hairline on the black side of the 3px hair line.
+$horizon: linear-gradient($silver, $silver) top / 100% 1px no-repeat,
+          $hair-line bottom / 100% 3px no-repeat;
 
 $primary:           $ink;
 $body-color:        $ink;
@@ -158,8 +165,8 @@ body:has(.hero)::before {
   color: $hero-fg;
 }
 
-// Inner pages have no hero, so the swirl's turquoise→red strip under the
-// navbar keeps them in the same family. Hidden on the home page, where the
+// Inner pages have no hero, so the horizon strip (silver hairline over the
+// turquoise→periwinkle hair line) keeps them in the same family. Hidden on the home page, where the
 // same line already sits under the hero.
 .navbar::after {
   content: "";
@@ -168,8 +175,8 @@ body:has(.hero)::before {
   left: 0;
   right: 0;
   bottom: 0;
-  height: 3px;
-  background: $swirl-line;
+  height: 4px;
+  background: $horizon;
   pointer-events: none;
 }
 body:has(.hero) .navbar::after {
@@ -181,7 +188,7 @@ body:has(.hero) .navbar::after {
 // items take no custom classes). See CLAUDE.md.
 .navbar a.nav-link[href$="/en/"],
 .navbar a.nav-link[href$="/../"] {
-  border: 1px solid rgba($hero-fg, 0.35);
+  border: 1px solid rgba($silver, 0.55);
   border-radius: 999px;
   padding: 0.15rem 0.75rem !important;
   margin-left: 0.5rem;
@@ -203,7 +210,22 @@ main h2 {
   font-size: 1.3rem;
   margin-top: 2.6rem;
   padding-bottom: 0.4rem;
-  border-bottom: 1px solid $rule;
+  border-bottom: 1px solid $silver;
+}
+// Crimson "eye" mark: a slit-pupil lozenge before each section heading and
+// the hero eyebrow. The only red outside the logo — keep it to these two.
+@mixin eye-mark {
+  content: "";
+  display: inline-block;
+  width: 0.3em;
+  height: 0.72em;
+  margin-right: 0.55em;
+  vertical-align: -0.04em;
+  background: $eye-crimson;
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+main h2::before {
+  @include eye-mark;
 }
 main h3 { font-size: 1.05rem; margin-top: 1.7rem; }
 main p, main li { line-height: 1.75; }
@@ -299,8 +321,8 @@ body:has(.hero) #title-block-header {
   left: 0;
   right: 0;
   bottom: 0;
-  height: 3px;
-  background: $swirl-line;
+  height: 4px;
+  background: $horizon;
   pointer-events: none;
   z-index: 2;
 }
@@ -311,6 +333,12 @@ body:has(.hero) #title-block-header {
   font-weight: 600;
   color: rgba($hero-fg, 0.62);
   margin-bottom: 0.6rem;
+}
+.hero .hero-eyebrow p::before {
+  @include eye-mark;
+  width: 0.42em;
+  height: 1em;
+  vertical-align: -0.12em;
 }
 .hero h1 {
   font-size: clamp(1.7rem, 4.2vw, 2.3rem);
@@ -603,7 +631,8 @@ main .research-card h3 a:focus-visible {
 .nav-footer {
   background: $black;
   border-top: 3px solid transparent;
-  border-image: $swirl-line 1;
+  border-image: $hair-line 1;
+  box-shadow: inset 0 1px 0 $silver;   // hairline on the black side
   margin-top: 4rem;
   padding-top: 1.1rem;
   padding-bottom: 1.1rem;

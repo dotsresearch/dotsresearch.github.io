@@ -373,10 +373,15 @@ body:has(.hero) #title-block-header {
 }
 @media (min-width: 576px) {
   .hero {
-    padding-right: max(
-      1.5rem,
-      calc(50vw - 540px + min(28vw, 16.5rem) + 2rem)
+    // Text stops short of the seal: the seal's own right offset (clamped
+    // exactly as in .hero::before) + its width + a gap.
+    padding-right: calc(
+      max(1.5rem, 50vw - 540px) + min(28vw, 16.5rem) + 2rem
     );
+    // Tall enough that the seal clears the fixed navbar (64px) with the
+    // same 1.35rem of air above it as below it; otherwise a short hero
+    // pushes the seal's top under the navbar and it looks cut off.
+    min-height: calc(64px + min(28vw, 16.5rem) + 2.7rem);
   }
 }
 @media (max-width: 575.98px) {

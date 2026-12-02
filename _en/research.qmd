@@ -3,9 +3,9 @@ title: "Research"
 ---
 
 We study dynamics, transport, and cloud processes in the upper troposphere and
-lower stratosphere (UTLS) using satellite observations, reanalysis, and
-trajectory models, and we develop methods for retrieving atmospheric state
-from satellite radiances.
+lower stratosphere (UTLS) using satellite observations, reanalysis, trajectory
+models, and climate and idealized models, and we develop methods for
+retrieving atmospheric state from satellite radiances.
 
 ## Stratosphere–troposphere exchange (STE) {#ste}
 
@@ -27,6 +27,19 @@ exchange.
 Our work covers the tropopause region in both the midlatitudes and the tropics —
 for example, gravity waves in the tropical tropopause layer and the cirrus they
 generate, and the monsoon anticyclones found at these altitudes.
+
+## Jet stream waviness {#jets}
+
+How wavy are the upper-tropospheric jet streams, and how will that waviness
+change as the climate changes? We measure the waviness of the polar and
+subtropical jets in each hemisphere separately, mainly as the average
+latitudinal displacement of the jet's core potential-vorticity contour
+(Martin 2021). We build an observed baseline from the ERA5 and MERRA-2
+reanalyses, examine projections from climate models (TaiESM1 and CMIP6), and
+run idealized experiments with the Isca model — dry Held–Suarez runs with
+upper-tropospheric tropical warming or polar warming, and moist aquaplanets —
+to separate how much of the waviness response comes from shifts of the jet and
+how much from changes in static stability, tropopause height, and eddies.
 
 ## Microwave satellite retrievals {#retrievals}
 

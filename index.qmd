@@ -45,6 +45,12 @@ DOTS — Dynamics and Observations: Tropopause and Satellites
 :::
 
 ::: {.research-card}
+### [噴流波動度](research.qmd#jets)
+
+上對流層噴流有多彎曲，以及在氣候變遷下如何改變。我們結合再分析資料、氣候模式與理想化實驗來探討。
+:::
+
+::: {.research-card}
 ### [微波衛星反演](research.qmd#retrievals)
 
 以機器學習從 ATMS 微波輻射量反演溫濕度剖面及水象粒子。

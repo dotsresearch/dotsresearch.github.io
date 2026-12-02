@@ -51,6 +51,13 @@ and monsoon anticyclones.
 :::
 
 ::: {.research-card}
+### [Jet stream waviness](research.qmd#jets)
+
+How wavy the upper-tropospheric jets are, and how that changes with the
+climate. We combine reanalyses, climate models, and idealized experiments.
+:::
+
+::: {.research-card}
 ### [Microwave satellite retrievals](research.qmd#retrievals)
 
 Machine-learning retrievals of temperature and humidity profiles and

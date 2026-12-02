@@ -2,7 +2,7 @@
 title: "研究"
 ---
 
-我們以衛星觀測、再分析資料與路徑模式，研究上對流層與下平流層（UTLS）的動力、傳送與雲過程，並發展從衛星輻射量反演大氣狀態的方法。
+我們以衛星觀測、再分析資料、路徑模式，以及氣候與理想化模式，研究上對流層與下平流層（UTLS）的動力、傳送與雲過程，並發展從衛星輻射量反演大氣狀態的方法。
 
 ## 平流層－對流層交換（stratospheric-tropospheric exchange） {#ste}
 
@@ -15,6 +15,10 @@ title: "研究"
 ## UTLS 過程（upper troposphere and lower stratosphere processes） {#utls}
 
 研究範圍涵蓋中緯度與熱帶的對流層頂附近區域，例如熱帶對流層頂層中的重力波及其所生成的卷雲，以及在此高度的季風反氣旋。
+
+## 噴流波動度（jet stream waviness） {#jets}
+
+上對流層噴流有多「彎曲」？在氣候變遷下，這種波動程度又會如何改變？我們分別量化南、北半球極地噴流與副熱帶噴流的波動度，主要指標為噴流核心位渦等值線的平均緯度偏移（average latitudinal displacement；Martin 2021）。我們以 ERA5 與 MERRA-2 再分析資料建立觀測基準，分析氣候模式（TaiESM1 與 CMIP6）的推估，並以 Isca 模式進行理想化實驗，包括加入熱帶上對流層增暖或極區增暖的乾 Held–Suarez 實驗，以及濕的水球（aquaplanet）實驗，藉此釐清波動度的變化有多少來自噴流位置的移動，又有多少來自靜力穩定度、對流層頂高度與渦流的改變。
 
 ## 微波衛星反演（microwave satellite retrievals） {#retrievals}
 

@@ -183,11 +183,9 @@ DOI (`10.5194/egusphere-YEAR-NNNN` for EGUsphere), so the submitted paper
 still ends in one clickable link. An entry with no preprint has neither.
 
 **A person** — copy a `.person-card` block in `people.qmd` *and*
-`_en/people.qmd`, under the right heading. Only the two staffed headings
-exist (主持人 / 研究助理 — Principal investigator / Research staff); the
-empty 研究生, 大學部專題生 and 畢業與離任成員 sections were deliberately
-removed rather than left standing empty, so add a heading back when there is
-somebody to put under it — in **both** trees. A card holds, in order: an optional
+`_en/people.qmd`, inside the page's single `.people-grid`, PI first. There
+are deliberately no section headings (removed on request): each person's
+position goes in `.person-role`, under the name. A card holds, in order: an optional
 `.person-photo` image, `.person-name`, `.person-role`, an optional
 `.person-exp` (prior appointments, newest first), an optional
 `.person-edu` (a plain markdown list, one degree per line, newest first), an
@@ -217,18 +215,19 @@ request. Do not add one back unless asked.
 **A live tool** — a `.tool-card` in `research.qmd` *and* `_en/research.qmd`,
 under the last section of each page (`## 線上工具（live tools）` /
 `## Live tools`), not under a research theme: a screenshot, `.tool-name`,
-`.tool-desc`, and a `.tool-link` pill pointing at the running app.
+and `.tool-desc`. The link to the running app is a navbar item in both
+`_quarto.yml` files, not a `.tool-link` pill on the card (moved on request).
 Screenshots go in `images/tools/`. The card is stacked, not two-column, so it
 degrades to a text-only card while the screenshot is still missing — which is
 why both `<a><img>` lines currently sit commented out. `.tool-desc` may hold
 several paragraphs and bullet lists; `styles.scss` keeps the lists compact.
 
 The one card today is **DOTS weather lab**, the group's own site with two
-pages (ATMS retrievals and QG ω over Himawari-9). It points at a **bare IP
+pages (ATMS retrievals and QG ω over Himawari-9). Its link is a **bare IP
 with a self-signed certificate** (`https://140.137.32.73:8050/`), so visitors
 get a browser interstitial before the app loads. Replacing it with a real
-hostname is two URL edits per language file — four occurrences total, two of
-them inside the commented-out `<img>` links.
+hostname is four URL edits: the navbar item in each `_quarto.yml`, and the
+commented-out `<img>` link in each `research.qmd`.
 
 **A research theme** — add a `##` section to `research.qmd` and
 `_en/research.qmd`, and, if it should be featured, a matching
@@ -316,11 +315,11 @@ Component classes: `.hero`, `.card-grid` +
 `.person-links`, `.person-bio`), `.tool-card` (with
 `.tool-shot`, `.tool-name`, `.tool-desc`, `.tool-link`), `.cta-link`.
 
-`.people-grid` deliberately uses `auto-fit` with a **capped** max track
-(`minmax(min(260px, 100%), 400px)`), not `auto-fill` with `1fr`. `auto-fill`
-keeps empty phantom tracks, which pins a lone card — the PI, alone in a
-section — to one narrow column and shreds the degree lines; an uncapped `1fr`
-swings the other way and stretches a single card across the page. The cards
+`.people-grid` deliberately uses a **capped** max track
+(`minmax(min(260px, 100%), 380px)`), not `1fr`, which would stretch a lone
+card across the page. Keep the cap at 380px or so: the browser counts columns
+by it, and two 400px cards plus the gap do not fit the 799px page column, so
+the cards would stack on a desktop. The cards
 also set `word-break: keep-all` on the name, role, experience, and degree
 list, because CSS otherwise breaks Chinese between any two characters and
 splits an institution name mid-word. Glue the degree title (博士, 碩士,

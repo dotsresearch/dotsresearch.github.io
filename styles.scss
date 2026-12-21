@@ -59,7 +59,13 @@ html {
   overflow-x: clip;
 }
 
+// The letterhead below hangs off the right edge on purpose. The clip on
+// html alone does not stop a phone from widening the page to fit it, so in
+// landscape the page zoomed out and the navbar stopped lining up with the
+// page. body clips it too. clip, not hidden, so body is not a scroll
+// container and sticky/fixed elements still work.
 body {
+  overflow-x: clip;
   position: relative;
   isolation: isolate;
   -webkit-font-smoothing: antialiased;
@@ -261,6 +267,13 @@ main a.cta-link:hover {
 // matching padding puts the text back on the column. A 3px ::after in the
 // logo's turquoise→red is the horizon.
 //
+// The breakout is negative margins on both sides with width left auto,
+// NOT `width: 100vw`. A fixed 100vw width becomes main.content's minimum
+// width in Safari (grid items default to min-width: auto), so on an iPhone
+// main grew to the full screen width while still starting at the 1.5em
+// gutter: a white strip down the left and everything cut off on the right.
+// Chrome does not do this, so Chrome's phone emulation never showed it.
+//
 // quarto-nav.js writes an inline padding-top on body equal to the
 // navbar height. !important is required to beat that so the sky band
 // can run under the bar (same $black) instead of leaving a white seam.
@@ -279,8 +292,8 @@ body:has(.hero) #title-block-header {
 .hero {
   position: relative;
   overflow: hidden;
-  width: 100vw;
   margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
   margin-bottom: 1.25rem;
   // max() keeps a readable inset on phones, where 50vw ≈ 50% and the
   // breakout padding would otherwise collapse to ~0 and clip the title.
@@ -467,14 +480,13 @@ main .research-card h3 a:focus-visible {
 }
 
 // --- People -----------------------------------------------------------
-// auto-FIT, not auto-fill: auto-fill keeps empty phantom tracks, which pins a
-// lone card (the PI) to one narrow column and wraps every degree line to
-// shreds. The max track is capped rather than 1fr so a single card stops at a
-// sane width instead of stretching across the whole page; min(...) lets it
-// shrink below the floor on a phone rather than overflow.
+// The max track is capped rather than 1fr so a card stops at a sane width
+// instead of stretching across the page. The browser counts columns by that
+// cap, and 380px is about the widest that fits two in the 799px page column.
+// min(...) lets a card shrink below the floor on a phone rather than overflow.
 .people-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 400px));
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 380px));
   justify-content: start;
   gap: 1.75rem;
   margin: 1.5rem 0 2.5rem;
@@ -620,6 +632,20 @@ main .research-card h3 a:focus-visible {
 // --- Publications -----------------------------------------------------
 // Spacing only — citation strings come from dots-lab.csl and must not
 // be restyled into a different format.
+//
+// Pandoc puts a second hanging indent (1.5em) on the whole list, on top of
+// Quarto's per-entry one. It only shifts the list off the page column,
+// which on a phone reads as a blank strip down the left. Keep the
+// per-entry indent, drop the list-level one.
+#refs.hanging-indent {
+  margin-left: 0;
+  text-indent: 0;
+}
+// DOI URLs have no break points; without this the longest one pushes the
+// page wider than a phone screen and it scrolls sideways.
+#refs .csl-entry a {
+  overflow-wrap: anywhere;
+}
 #refs .csl-entry {
   margin-bottom: 1.15rem;
   padding-bottom: 1.15rem;

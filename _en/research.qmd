@@ -44,9 +44,9 @@ hydrometeors from ATMS microwave radiances.
 ## Live tools
 
 <!-- Live-tool card: DOTS weather lab. Put the screenshot in images/tools/ at
-     the repo root and uncomment the <a><img> line below. If the URL changes to
-     a real hostname, it is two edits here (the link and the commented image
-     link) and two in ../research.qmd. -->
+     the repo root and uncomment the <a><img> line below. The link to the
+     tool is in the navbar (_quarto.yml); if the URL changes, update the
+     commented image link below too. -->
 ::: {.tool-card}
 <!-- Uncomment once a screenshot exists: <a href="https://140.137.32.73:8050/" target="_blank" rel="noopener"><img src="/images/tools/dots-weather-lab.png" class="tool-shot" alt="DOTS weather lab interface"></a> -->
 
@@ -80,5 +80,4 @@ NOAA GFS model, drawn over Himawari-9 infrared or water-vapor images. It covers
 leaves out the heating from clouds and rain. Treat both products as
 illustrations.*
 :::
-[Open the tool](https://140.137.32.73:8050/){.tool-link target="_blank" rel="noopener"}
 :::

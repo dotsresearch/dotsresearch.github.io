@@ -6,8 +6,6 @@ title: "成員"
      英文版 _en/people.qmd 也要同步新增對應的一位。
      若尚無照片，將 <img> 那一行刪除或註解即可。 -->
 
-## 主持人
-
 ::: {.people-grid}
 ::: {.person-card}
 <!-- 照片就緒後取消註解：<img src="/images/people/kai-wei-chang.jpg" class="person-photo" alt="張凱威"> -->
@@ -16,7 +14,7 @@ title: "成員"
 張凱威 Kai-Wei Chang
 :::
 ::: {.person-role}
-專任助理教授
+主持人 · 專任助理教授
 :::
 ::: {.person-exp}
 - 德州農工大學 大氣科學系&nbsp;博士後研究員
@@ -30,11 +28,7 @@ title: "成員"
 [Google Scholar](https://scholar.google.com/citations?user=7ZGxKSAAAAAJ&hl=en) · [簡歷 CV（PDF）](/files/cv-kai-wei-chang.pdf)
 :::
 :::
-:::
 
-## 研究助理
-
-::: {.people-grid}
 ::: {.person-card}
 <!-- 照片就緒後取消註解：<img src="/images/people/chia-hui-chung.jpg" class="person-photo" alt="鍾佳慧"> -->
 

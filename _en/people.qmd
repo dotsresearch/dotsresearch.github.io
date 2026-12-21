@@ -7,8 +7,6 @@ title: "People"
      ../people.qmd as well. Delete or comment out the <img> line if there
      is no photo. -->
 
-## Principal investigator
-
 ::: {.people-grid}
 ::: {.person-card}
 <!-- Uncomment once a photo exists: <img src="/images/people/kai-wei-chang.jpg" class="person-photo" alt="Kai-Wei Chang"> -->
@@ -17,7 +15,7 @@ title: "People"
 Kai-Wei Chang 張凱威
 :::
 ::: {.person-role}
-Assistant Professor
+Principal Investigator · Assistant Professor
 :::
 ::: {.person-exp}
 - Postdoctoral Researcher, Department of Atmospheric Sciences, Texas A&M University
@@ -31,11 +29,7 @@ Assistant Professor
 [Google Scholar](https://scholar.google.com/citations?user=7ZGxKSAAAAAJ&hl=en) · [CV (PDF)](../files/cv-kai-wei-chang.pdf)
 :::
 :::
-:::
 
-## Research staff
-
-::: {.people-grid}
 ::: {.person-card}
 <!-- Uncomment once a photo exists: <img src="/images/people/chia-hui-chung.jpg" class="person-photo" alt="C.-H. Chung"> -->
 

@@ -24,6 +24,10 @@ website:
         text: "People"
       - href: publications.qmd
         text: "Publications"
+      # External: the group's own server. Same item in both _quarto.yml files.
+      - href: https://140.137.32.73:8050/
+        text: "DOTS weather lab"
+        target: _blank
     right:
       # Language toggle back to the Chinese site. MUST be ../ and not / —
       # Quarto resolves / against THIS project's root (/en/), so a plain /

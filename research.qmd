@@ -27,8 +27,8 @@ title: "研究"
 ## 線上工具（live tools）
 
 <!-- 線上工具卡片：DOTS weather lab。擷取畫面請放入 images/tools/，並將下方
-     <a><img> 那一行取消註解。網址若改為正式網域，這裡與 _en/research.qmd
-     各改兩處（連結與註解中的圖片連結）。 -->
+     <a><img> 那一行取消註解。工具連結在導航列（_quarto.yml）；網址若變更，
+     下方註解中的圖片連結也要一併修改。 -->
 ::: {.tool-card}
 <!-- 擷取畫面就緒後取消註解：<a href="https://140.137.32.73:8050/" target="_blank" rel="noopener"><img src="/images/tools/dots-weather-lab.png" class="tool-shot" alt="DOTS weather lab 網站介面"></a> -->
 
@@ -52,5 +52,4 @@ DOTS weather lab
 
 *注意：ATMS 模式以夏季（2023 年 6–8 月）資料訓練，QG ω 則未計入雲與降雨的加熱。兩項產品都請視為示意。*
 :::
-[開啟工具](https://140.137.32.73:8050/){.tool-link target="_blank" rel="noopener"}
 :::

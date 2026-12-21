@@ -27,6 +27,10 @@ website:
         text: "成員"
       - href: publications.qmd
         text: "論文"
+      # External: the group's own server. Same item in both _quarto.yml files.
+      - href: https://140.137.32.73:8050/
+        text: "DOTS weather lab"
+        target: _blank
     right:
       # Language toggle. Quarto rewrites this to ./en/ at render time.
       - href: /en/

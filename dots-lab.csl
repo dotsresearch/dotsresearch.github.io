@@ -92,10 +92,16 @@
           </else>
         </choose>
       </if>
-      <!-- AMS journal article: Journal, volume, pages. No issue number. -->
+      <!-- AMS journal article: Journal, volume, pages. No issue number.
+           An accepted article with neither volume nor pages is "in press". -->
       <else>
         <group delimiter=", ">
           <text variable="container-title" font-style="italic"/>
+          <choose>
+            <if variable="volume page" match="none">
+              <text value="in press"/>
+            </if>
+          </choose>
           <text variable="volume"/>
           <text variable="page"/>
         </group>

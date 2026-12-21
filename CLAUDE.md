@@ -146,6 +146,13 @@ where it stands (`Manuscript submitted`, or, once a preprint is posted,
 `@article` once it is accepted. The note is printed in place of the journal
 name.
 
+An accepted paper that is not yet published goes in as `@article` with a
+`journal` but no `volume` or `pages`. The style then prints it as
+"*Atmos. Chem. Phys.*, in press" (AMS convention). Keep the preprint's
+`doi`/`url` until the journal issues its own DOI, then add `volume` and `pages`
+and swap the DOI. Check Crossref first: Copernicus final DOIs only exist once
+the paper is published.
+
 Two rules for entries, both explained in §9:
 
 - **Write titles in sentence case** (AMS style), capitalising the first word

@@ -124,18 +124,35 @@
       <key macro="submitted-first"/>
       <key macro="author"/>
     </sort>
-    <layout suffix=".">
-      <text macro="author"/>
-      <text macro="year" prefix=", " suffix=": "/>
-      <text variable="title"/>
-      <text macro="container" prefix=". "/>
-      <!-- AMS prints the DOI as a full https://doi.org/ URL. This uses the
-           URL variable, not DOI, on purpose: pandoc hyperlinks whatever this
-           renders, so URL yields one clean link over the whole string, while
-           DOI with a "https://doi.org/" prefix would leave the prefix outside
-           the anchor and underline only the tail. Entries carry both fields;
-           if url is ever missing, pandoc falls back to linking the title. -->
-      <text variable="URL" prefix=", "/>
+    <layout>
+      <!-- Only entries written in Chinese set a language (langid in the .bib);
+           they get full-width punctuation. Everything else is AMS. -->
+      <choose>
+        <if variable="language">
+          <text macro="author"/>
+          <text macro="year" prefix="，" suffix="："/>
+          <text variable="title"/>
+          <text macro="container" prefix="。"/>
+          <text variable="URL" prefix="，"/>
+          <text value="。"/>
+        </if>
+        <else>
+          <group>
+            <text macro="author"/>
+            <text macro="year" prefix=", " suffix=": "/>
+            <text variable="title"/>
+            <text macro="container" prefix=". "/>
+            <!-- AMS prints the DOI as a full https://doi.org/ URL. This uses the
+                 URL variable, not DOI, on purpose: pandoc hyperlinks whatever this
+                 renders, so URL yields one clean link over the whole string, while
+                 DOI with a "https://doi.org/" prefix would leave the prefix outside
+                 the anchor and underline only the tail. Entries carry both fields;
+                 if url is ever missing, pandoc falls back to linking the title. -->
+            <text variable="URL" prefix=", "/>
+          </group>
+          <text value="."/>
+        </else>
+      </choose>
     </layout>
   </bibliography>
 </style>

@@ -153,6 +153,11 @@ An accepted paper that is not yet published goes in as `@article` with a
 and swap the DOI. Check Crossref first: Copernicus final DOIs only exist once
 the paper is published.
 
+A paper written in Chinese is listed entirely in Chinese, on both pages (on
+request): Chinese title, `author={{鍾佳慧、張凱威}}` as one double-braced string,
+`langid={chinese}`, and a Chinese `note` or `journal`. `langid` is what makes
+`dots-lab.csl` use full-width punctuation, so never set it on an English entry.
+
 Two rules for entries, both explained in §9:
 
 - **Write titles in sentence case** (AMS style), capitalising the first word

@@ -25,7 +25,7 @@ title: "成員"
 - 2011　國立中央大學 大氣科學學系太空組&nbsp;學士
 :::
 ::: {.person-links}
-[Google Scholar](https://scholar.google.com/citations?user=7ZGxKSAAAAAJ&hl=en) · [簡歷 CV（PDF）](/files/cv-kai-wei-chang.pdf)
+[Google Scholar](https://scholar.google.com/citations?user=7ZGxKSAAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-4674-2662) · [簡歷 CV（PDF）](/files/cv-kai-wei-chang.pdf)
 :::
 :::
 

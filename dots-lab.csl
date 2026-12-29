@@ -13,7 +13,8 @@
     first rather than alphabetically, and submitted work (@unpublished) sorts
     above published work of the same year and prints its note field in place
     of the journal. Each reference ends in its DOI, rendered as a single
-    hyperlink over the full https://doi.org/ URL.</summary>
+    hyperlink over the full https://doi.org/ URL, followed by a [PDF] link when
+    the entry's annote field holds one.</summary>
     <updated>2026-09-10T00:00:00+00:00</updated>
   </info>
 
@@ -153,6 +154,8 @@
           <text value="."/>
         </else>
       </choose>
+      <!-- Optional download link: annote holds an \href to files/papers/. -->
+      <text variable="annote" prefix=" [" suffix="]"/>
     </layout>
   </bibliography>
 </style>

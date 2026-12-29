@@ -13,7 +13,7 @@ Published at <https://dotsresearch.github.io> from the `gh-pages` branch.
 ```
 .                     Chinese project  (_quarto.yml,     lang: zh-Hant) -> _site/
 ├── _en/              English project  (_en/_quarto.yml, lang: en)      -> _site/en/
-├── files/            shared downloads, e.g. the PI's CV PDF (root only)
+├── files/            shared downloads: the PI's CV PDF, papers/ (root only)
 ├── images/           shared images    (root only — never duplicated into _en/)
 │   ├── tools/        screenshots of live tools
 │   └── people/       member photos
@@ -187,6 +187,25 @@ both fields too **once its preprint is posted** — pointing at the preprint
 DOI (`10.5194/egusphere-YEAR-NNNN` for EGUsphere), so the submitted paper
 still ends in one clickable link. An entry with no preprint has neither.
 
+**A paper's PDF** — put the file at `files/papers/<citekey>.pdf` and add one
+field to its entry in `publications.bib`:
+
+```
+  annote={\href{../files/papers/chang2020influence.pdf}{PDF}}
+```
+
+`dots-lab.csl` prints it as "[PDF]" after the reference, on both pages. Keep
+the `../`: the same string is rendered into both trees, and a leading `/`
+would become `/en/files/` on the English page. On the Chinese page the extra
+`..` is dropped at the domain root, so the link works on the served site but
+not from a `file://` path.
+
+**Check the publisher's terms before adding a file.** Everything in `files/`
+is public after the next publish. Open-access papers (CC BY, such as ACP) are
+fine; AGU and AMS papers have their own conditions for author copies. The 2021
+J. Atmos. Sci. paper has only its DOI link on purpose, because AMS asks authors
+to link to its copy rather than host the PDF.
+
 **A person** — copy a `.person-card` block in `people.qmd` *and*
 `_en/people.qmd`, inside the page's single `.people-grid`, PI first. There
 are deliberately no section headings (removed on request): each person's
@@ -354,7 +373,7 @@ pages. AMS omits the issue number, so the CSL ignores `number` even though the
 `.bib` still carries it. Seven or more authors collapse to "and Coauthors",
 per AMS.
 
-It departs from stock AMS in three deliberate ways:
+It departs from stock AMS in four deliberate ways:
 
 1. **Sorted newest first** (`<key variable="issued" sort="descending"/>`),
    rather than alphabetically by author — alphabetical buries recent work.
@@ -369,8 +388,10 @@ It departs from stock AMS in three deliberate ways:
    If an entry has no `url`, pandoc falls back to hyperlinking the *title*
    instead, which still works but makes that entry look different from the
    rest — so keep `url` on every published entry.
+4. **An optional "[PDF]" link** follows the reference when the entry has an
+   `annote` field (see §6).
 
-If you swap in a stock AMS style from the CSL repository, all three behaviours
+If you swap in a stock AMS style from the CSL repository, all four behaviours
 disappear and the page silently reorders.
 
 ### Keep the two languages rendering identically
